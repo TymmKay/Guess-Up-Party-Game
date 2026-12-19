@@ -24,6 +24,7 @@ android {
 
   // Do not remove or modify these signingConfigs. They are necessary for building, installing,
   // and updating Android apps in AI Studio.
+  val debugKeystoreFile = rootProject.file("debug.keystore")
   signingConfigs {
     create("release") {
       val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
@@ -31,6 +32,14 @@ android {
       storePassword = System.getenv("STORE_PASSWORD")
       keyAlias = "upload"
       keyPassword = System.getenv("KEY_PASSWORD")
+    }
+    create("debugConfig") {
+      if (debugKeystoreFile.exists()) {
+        storeFile = debugKeystoreFile
+        storePassword = "android"
+        keyAlias = "androiddebugkey"
+        keyPassword = "android"
+      }
     }
   }
 
@@ -45,9 +54,13 @@ android {
       signingConfig = signingConfigs.getByName("release")
     }
     debug {
-      // Uses Android's default debug signing config (~/.android/debug.keystore) so CI builds
-      // do not require a committed debug.keystore file.
-      signingConfig = signingConfigs.getByName("debug")
+      // Uses project debug.keystore when present (matching Firebase SHA-1) and falls back to
+      // Android's default debug signing config on CI when debug.keystore is absent.
+      signingConfig = if (debugKeystoreFile.exists()) {
+        signingConfigs.getByName("debugConfig")
+      } else {
+        signingConfigs.getByName("debug")
+      }
     }
   }
   compileOptions {

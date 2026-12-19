@@ -40,7 +40,7 @@
   - **Everyday Life** (56 words) — Daily scenes, transport, and household items (*Matatu, Boda Boda, M-Pesa, Ironing Clothes*)
   - **Kenyan Table** (56 words) — Popular foods and drinks (*Chapati, Nyama Choma, Ugali, Pilau*)
   - **Places & Landmarks** (56 words) — Towns, parks, and iconic sights (*Nairobi, Mombasa, Kisumu, Mount Kenya*)
-  - **Athletes & Icons** (56 words) — Legends across sports, arts, and history (*Eliud Kipchoge, Faith Kipyegon*)
+  - **African Celebrities** (56 words) — Musicians, actors, comedians, athletes, and icons from across Africa (*Burna Boy, Tyla, Lupita Nyong'o, Mohamed Salah, Trevor Noah*)
   - **Act It Out** (56 words) — Motion and action prompts (*Driving a Car, Cooking, Swimming*)
   - **Wildlife & Nature** (56 words) — Animals and the outdoors (*Lion, Elephant, Giraffe, Zebra, Eagle*)
 - **Flexible Match & Game Setup**
