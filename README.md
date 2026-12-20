@@ -58,12 +58,16 @@
 
 ---
 
-## Download & Release (`v1.0.0`)
+## Download & Releases
 
-1. Open the repository's **Releases** page on the right sidebar and download **`GuessUp-v1.0.0.apk`**.
+### Latest Release (`v1.1.0`)
+1. Open the repository's **Releases** page on the right sidebar and download **`GuessUp-v1.1.0.apk`**.
 2. Open the `.apk` file on your Android device (Android 7.0+) and allow installation from your browser/files app if prompted.
 
-See [CHANGELOG.md](CHANGELOG.md) for the full **GuessUp! v1.0.0** release notes.
+### Previous Release (`v1.0.0`)
+- **`GuessUp-v1.0.0.apk`** remains available under **Releases** alongside `v1.1.0`.
+
+See [CHANGELOG.md](CHANGELOG.md) for the full release notes for both versions.
 
 ---
 
